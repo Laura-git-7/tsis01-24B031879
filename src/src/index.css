@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background: #fffdf5;
+}
+
+.sakura-page {
+  position: relative;
+  isolation: isolate;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #ffe8e8 0%, #e6e6fa 48%, #fffdf5 100%);
+}
+
+.sakura-page::before,
+.sakura-page::after {
+  position: absolute;
+  z-index: 0;
+  width: 14px;
+  height: 22px;
+  border-radius: 70% 30% 70% 30%;
+  background: #e8a9b8;
+  content: '';
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.sakura-page::before {
+  top: 7rem;
+  right: 2rem;
+  box-shadow:
+    -28px 32px 0 #e8a9b8,
+    30px 64px 0 #e8a9b8,
+    -46px 92px 0 #b8c9b7;
+  transform: rotate(28deg);
+}
+
+.sakura-page::after {
+  bottom: 12rem;
+  left: 1.25rem;
+  box-shadow:
+    28px -32px 0 #e8a9b8,
+    58px -2px 0 #b8c9b7,
+    12px 42px 0 #e8a9b8;
+  transform: rotate(-24deg);
+}
+
+.sakura-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+.sakura-page article {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.sakura-page article:hover {
+  border-color: #eab5c2;
+  box-shadow: 0 12px 28px rgba(173, 106, 126, 0.12);
+  transform: translateY(-3px);
+}
+
+.sakura-page a,
+.sakura-page button {
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
