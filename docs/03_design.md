@@ -14,6 +14,7 @@ The website is built as a responsive single-page React + TypeScript application 
 ├── #plans      [data-section="plans"]      — South Korea, master's abroad, business, polyglot, IT career
 ├── #contact    [data-section="contact"]    — Public GitHub & safe contact links
 └── #privacy    [data-section="privacy"]    — Privacy & non-disclosure statement
+```
 3. Low-Fidelity Wireframes (Desktop & Mobile 375px)
 Desktop Layout (>= 1024px)
 Plaintext
