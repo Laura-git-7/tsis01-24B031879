@@ -1,1 +1,6 @@
-test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+id,area,scenario,expected,status
+T01,i18n,Switch language between kk, ru, and en,UI text updates and html lang attribute matches selected language,PASS
+T02,layout,Inspect page at 375px width in DevTools,No horizontal scroll and no clipped content,PASS
+T03,media,Verify all 6 images load with alt attributes,All images render with non-zero dimensions and descriptive alt text,PASS
+T04,navigation,Click GitHub and section navigation controls,Links open valid URLs and required data-section markers exist,PASS
+T05,deployment,Open live site over HTTPS on InfinityFree,Page loads over HTTPS with assets and styles intact,PASS
