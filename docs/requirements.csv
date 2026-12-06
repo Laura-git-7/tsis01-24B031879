@@ -1,1 +1,28 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (kk, ru, en) on every main page,high,1
+FR-02,FR,,Switching language updates html lang attribute to kk ru or en,high,1
+FR-03,FR,,Site provides intro section and required data-testid language and menu markers,high,1
+FR-04,FR,,Site displays education details for KBTU Information Systems and Secondary School No. 1 Altyn Belgi,high,1
+FR-05,FR,,Site displays completed courses across semesters 1 to 5,high,1
+FR-06,FR,,Site displays hobbies achievements and activities including theater FC Kairat volunteering drawing mountains and doramas,medium,2
+FR-07,FR,,Site displays projects learning portfolio and future plans including South Korea master abroad business polyglot and IT career,medium,2
+FR-08,FR,,Site displays safe contact options and a concise privacy statement,high,2
+NFR-01,NFR,,Responsive layout with zero horizontal overflow at 375 px width,high,1
+NFR-02,NFR,,Clear navigation and consistent multilingual structure across sections,high,1
+NFR-03,NFR,,Valid UTF-8 charset meta viewport meaningful title and alt attributes on all images,high,1
+NFR-04,NFR,,No private data grades phone address documents or unapproved third-party details published,high,2
+NFR-05,NFR,,Served over HTTPS with no broken links missing files http assets or exposed secrets,high,2
+NFR-06,NFR,,Fast static asset loading on InfinityFree hosting,medium,2
+NFR-07,NFR,,Semantic HTML and modular maintainable code and translation data,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the site is open, When I click data-testid lang-ru, Then visible text is in Russian and html lang is ru",high,1
+US-02,US,FR-01,As a visitor I want to switch the site between Kazakh and English,high,1
+AC-02,AC,US-02,"Given the site is open, When I click data-testid lang-kk or lang-en, Then text switches to Kazakh or English with proper UTF-8 characters and html lang updates",high,1
+US-03,US,FR-04,As a visitor I want to see my KBTU education and high school Altyn Belgi medal,high,1
+AC-03,AC,US-03,"Given the education section is visible, When I view it, Then KBTU Information Systems admission 2024 full grant and School No. 1 Altyn Belgi are shown",high,1
+US-04,US,FR-05,As a visitor I want to browse my completed courses from semesters 1 to 5,medium,1
+AC-04,AC,US-04,"Given the subjects section is visible, When I view semesters 1 to 5, Then all listed courses are displayed cleanly",medium,1
+US-05,US,FR-06,As a visitor I want to share my hobbies theater FC Kairat volunteering drawing nature and doramas,medium,2
+AC-05,AC,US-05,"Given the activities section is visible, When I view it, Then theater FC Kairat volunteering drawing mountains/nature and doramas are presented",medium,2
+US-06,US,FR-07,As a visitor I want to share my projects and plans for South Korea master abroad business polyglot and IT career,medium,2
+AC-06,AC,US-06,"Given the projects and plans sections are visible, When I view it, Then South Korea master degree business polyglot and IT career plans are presented",medium,2
